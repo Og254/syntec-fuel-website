@@ -1,0 +1,92 @@
+# Syntec Fuel Image Assets Directory
+
+This directory should contain the following images for the Syntec Fuel website:
+
+## Logo and Branding
+- syntec-fuel-logo.svg - Main Syntec Fuel logo
+- syntec-fuel-logo-white.svg - White version for dark backgrounds
+- favicon.ico - Website favicon
+
+## Homepage Images
+- **hydrogen-pipeline-background.jpg** - HERO BACKGROUND: Hydrogen pipeline infrastructure with H2 tanks, gauges, and wind turbines (1920x1080 or higher)
+- hydrogen-technology.jpg - Silicon-based hydrogen technology for about section
+- silicon-hydrogen-technology.png - Diagram showing silicon-based hydrogen process
+- hydrogen-advantages.jpg - Image representing hydrogen technology advantages
+- hydrogen-applications.jpg - Image showing hydrogen applications across industries
+- hydrogen-storage.jpg - Safe hydrogen storage solutions
+- clean-energy.jpg - Clean energy applications
+- industrial-hydrogen.jpg - Industrial hydrogen applications
+- research-development.jpg - R&D facilities and laboratories
+
+## About Us Page Images
+- syntec-fuel-story.jpg - Company story and mission image
+- journey.jpg - Technology development journey image
+- about-cta.jpg - Call-to-action section image
+
+## Icons and Graphics
+- hydrogen-icon-1.svg - Hydrogen market statistics icon 1
+- hydrogen-icon-2.svg - Hydrogen market statistics icon 2
+- silicon-icon.svg - Silicon technology icon
+- energy-storage-icon.svg - Energy storage icon
+- transport-icon.svg - Transport solutions icon
+- safety-icon.svg - Safety technology icon
+- location-icon.svg - Location/address icon for contact page
+- phone-icon.svg - Phone icon for office phone number
+- email-icon.svg - Email icon for contact information
+- linkedin-icon.svg - LinkedIn social media icon
+
+## Team Photos (for Meet the Team page)
+- ceo-photo.jpg - CEO photo
+- cto-photo.jpg - Chief Technology Officer photo
+- cfo-photo.jpg - Chief Financial Officer photo
+- head-research.jpg - Head of Research photo
+- head-engineering.jpg - Head of Engineering photo
+- head-operations.jpg - Head of Operations photo
+- senior-scientist-1.jpg - Senior Scientist photo
+- senior-scientist-2.jpg - Senior Scientist photo
+- project-manager.jpg - Project Manager photo
+- business-development.jpg - Business Development photo
+
+## Process and Technology Images
+- silicon-hydrogen-process.jpg - Detailed silicon-hydrogen process image
+- laboratory-facilities.jpg - Laboratory and research facilities
+- pilot-plant.jpg - Pilot plant operations
+- hydrogen-production.jpg - Hydrogen production facility
+- silicon-processing.jpg - Silicon processing technology
+- energy-conversion.jpg - Energy conversion systems
+
+## Background and Hero Images
+- hero-video.mp4 - Main hero section video showing hydrogen technology
+- hero-background.jpg - Fallback hero background image
+- technology-hero.jpg - Technology page hero image
+- about-hero.jpg - About page hero image
+- contact-hero.jpg - Contact page hero image
+
+## Industry and Application Images
+- automotive-hydrogen.jpg - Hydrogen in automotive applications
+- industrial-processes.jpg - Industrial hydrogen processes
+- power-generation.jpg - Hydrogen power generation
+- renewable-energy.jpg - Renewable energy integration
+- fuel-cells.jpg - Fuel cell technology
+- green-hydrogen.jpg - Green hydrogen production
+
+## Safety and Environmental Images
+- safety-systems.jpg - Safety systems and protocols
+- environmental-benefits.jpg - Environmental impact benefits
+- carbon-reduction.jpg - Carbon footprint reduction
+- sustainable-future.jpg - Sustainable energy future
+
+Note: All images should reflect Syntec Fuel's focus on:
+- Silicon-based hydrogen technology
+- Clean energy solutions
+- Industrial applications
+- Research and development
+- Safety and efficiency in hydrogen storage/transport
+- Environmental sustainability
+
+Technical Requirements:
+- All images should be optimized for web use
+- Include appropriate alt text for accessibility
+- Recommended formats: SVG for icons and logos, JPG for photos, PNG for graphics with transparency
+- High-resolution versions for hero images (1920x1080 minimum)
+- Mobile-optimized versions for responsive design

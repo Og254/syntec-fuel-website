@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Syntec Fuel</title>
+    <meta name="description" content="Get in touch with Syntec Fuel to learn more about our silicon-based hydrogen technology and clean energy solutions.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYIXLZ62EH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZYIXLZ62EH');
+    </script>
+    
+    <!-- reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+    <!-- Skip to content link -->
+    <a href="#main-content" class="skip-link">Skip to contents</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/syntec-fuel-logo.svg" alt="Syntec Fuel" width="150" height="40">
+                    </a>
+                </div>
+
+                <div class="navbar-menu" id="navbar-menu">
+                    <ul class="navbar-nav">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                        <li><a href="meet-the-team.html" class="nav-link">Meet the Team</a></li>
+                        <li><a href="technology.html" class="nav-link">Technology</a></li>
+                        <li><a href="knowledge-base.html" class="nav-link">Knowledge Base</a></li>
+                        <li><a href="vacancies.html" class="nav-link">Vacancies</a></li>
+                        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Contact</h1>
+                <p class="page-subtitle">Get in touch with us to learn more about our silicon-based hydrogen technology and clean energy solutions</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2>Send us a message</h2>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Please select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="partnership">Partnership Opportunities</option>
+                                    <option value="technology">Technology Information</option>
+                                    <option value="investment">Investment Opportunities</option>
+                                    <option value="media">Media Inquiry</option>
+                                    <option value="careers">Careers</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Please tell us more about your inquiry..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <label for="newsletter">I would like to receive the Syntec Fuel newsletter</label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="privacy" name="privacy" required>
+                                    <label for="privacy">I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a> *</label>
+                                </div>
+                            </div>
+                            
+                            <!-- reCAPTCHA -->
+                            <div class="form-group">
+                                <div class="g-recaptcha" data-sitekey="6LcYourSiteKeyHere"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>Get in touch</h2>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="assets/images/location-icon.svg" alt="Location">
+                                </div>
+                                <div class="contact-content">
+                                    <h3>Postal Address</h3>
+                                    <p>Syntec Fuel<br>
+                                    16192 Coastal Hwy<br>
+                                    Lewes, DE 19958<br>
+                                    United States</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="assets/images/phone-icon.svg" alt="Phone">
+                                </div>
+                                <div class="contact-content">
+                                    <h3>Office Phone</h3>
+                                    <p><a href="tel:+13025819288">+1 (302) 581-9288</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="assets/images/email-icon.svg" alt="Email">
+                                </div>
+                                <div class="contact-content">
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:info@syntec-fuel.com">info@syntec-fuel.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="assets/images/linkedin-icon.svg" alt="LinkedIn">
+                                </div>
+                                <div class="contact-content">
+                                    <h3>LinkedIn</h3>
+                                    <p><a href="https://linkedin.com/company/syntec-fuel" target="_blank" rel="noopener noreferrer">Follow us on LinkedIn</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="office-hours">
+                            <h3>Office Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM (EST)<br>
+                            Saturday - Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2>Find us</h2>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.123456789!2d-75.1398!3d38.7223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b8c0a1b2c3d4e5%3A0x1234567890abcdef!2s16192%20Coastal%20Hwy%2C%20Lewes%2C%20DE%2019958%2C%20USA!5e0!3m2!1sen!2sus!4v1234567890123"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Syntec Fuel Office Location">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <p>Sign up to the 'Hydrogen Insights' quarterly newsletter, for the latest silicon-based hydrogen technology news.</p>
+                <a href="#newsletter" class="btn btn-secondary">Sign up here</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/syntec-fuel-logo.svg" alt="Syntec Fuel" class="footer-logo">
+                    <p class="footer-cta">Get in touch with us</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-column">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about-us.html">About Us</a></li>
+                            <li><a href="meet-the-team.html">Meet the Team</a></li>
+                            <li><a href="technology.html">Technology</a></li>
+                            <li><a href="solutions.html">Solutions</a></li>
+                            <li><a href="knowledge-base.html">Knowledge Base</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© Syntec Fuel 2025</p>
+                <p class="disclaimer">The information provided by Syntec Fuel on this site is for general informational purposes only. All information is provided in good faith, however we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability or completeness of any information on the site. Under no circumstance shall we have any liability for any loss or damage of any kind incurred as a result of the use of the site or reliance on any information provided on the site.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/contact.js"></script>
+</body>
+</html>

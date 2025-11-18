@@ -1,0 +1,52 @@
+# Image Assets Directory
+
+This directory should contain the following images for the Metafuels website:
+
+## Logo and Branding
+- logo.svg - Main Metafuels logo
+- favicon.ico - Website favicon
+
+## Homepage Images
+- team-photo.jpg - Photo of the Metafuels team
+- aerobrew-diagram.png - Diagram showing the aerobrew process
+- advantages.jpg - Image representing SAF advantages
+- biogenic.jpg - Image showing biogenic route
+- iea-projection.jpg - IEA projection visualization
+- airlines.jpg - Airlines/aviation image
+- cta-image.jpg - Call-to-action section image
+
+## Icons and Graphics
+- icon-1.svg - Market statistics icon 1
+- icon-2.svg - Market statistics icon 2
+- airline-icon.svg - Airline industry icon
+- methanol-icon.svg - Green methanol process icon
+- saf-icon.svg - Sustainable aviation fuel icon
+
+## Team Photos (for Meet the Team page)
+- leigh-hackett.jpg - Chairman & CCO photo
+- saurabh-kapoor.jpg - CEO photo
+- ulrich-koss.jpg - Chief Technologist photo
+- nihad-kasraoui.jpg - Head of Process Engineering photo
+- nina-bukreieva.jpg - Assistant and Office Manager photo
+- pedro-alvarez.jpg - Head of R&D photo
+- matthias-schnellmann.jpg - Senior Project Development Manager photo
+- staffan-joensson.jpg - Project Director photo
+- fabian-dhont.jpg - Plant Design Engineer photo
+- jorge-gonzalez.jpg - Senior Chemist photo
+- victoria-genissel.jpg - Senior Process Engineer photo
+- bettina-eberle.jpg - Sustainability Engineer photo
+- olivier-van-bladel.jpg - Product Manager photo
+- zahra-majidian.jpg - Project Engineer photo
+
+## Process and Technology Images
+- aerobrew-process.jpg - Detailed aerobrew process image
+- paul-scherrer-institut.jpg - PSI collaboration image
+- lab-equipment.jpg - Laboratory equipment image
+- sustainable-fuel.jpg - Sustainable fuel production image
+
+## Background and Hero Images
+- hero-video.mp4 - Main hero section video
+- hero-background.jpg - Fallback hero background image
+
+Note: All images should be optimized for web use and include appropriate alt text for accessibility.
+Recommended formats: SVG for icons and logos, JPG for photos, PNG for graphics with transparency.
